@@ -1,16 +1,7 @@
-<h1 align="center">Miruna Maria Sommer</h1>
+# Miruna Maria Sommer
 
-<p align="center">
-  Studentă în anul 2 · Ingineria Sistemelor · Facultatea de Automatică și Calculatoare, Politehnica București
-</p>
-
-<p align="center">
-  Sisteme embedded cu Arduino · C / C++ · Python · HTML și CSS
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/miruna-sommer-007601444/">LinkedIn</a>
-</p>
+Studentă în anul 2 la Ingineria Sistemelor, Facultatea de Automatică și Calculatoare, Politehnica București.<br>
+Sisteme embedded cu Arduino · C / C++ · Python · HTML și CSS · [LinkedIn](https://www.linkedin.com/in/miruna-sommer-007601444/)
 
 ---
 
