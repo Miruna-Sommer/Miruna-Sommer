@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Sisteme embedded cu Arduino · C / C++ · Python
+  Sisteme embedded cu Arduino · C / C++ · Python · HTML și CSS
 </p>
 
 <p align="center">
@@ -50,7 +50,19 @@ Afișaj portabil de 32×8 LED-uri, alimentat de la baterie, controlat de un Ardu
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+<a href="https://miruna-sommer.github.io/stop-defrisarii/">
+<img src="https://raw.githubusercontent.com/Miruna-Sommer/stop-defrisarii/main/docs/desktop-hero.jpg" alt="Stop defrișării, pagina principală" width="100%">
+</a>
+
+### [Stop defrișării](https://github.com/Miruna-Sommer/stop-defrisarii)
+**Landing page · [site live](https://miruna-sommer.github.io/stop-defrisarii/)**
+
+Pagină de informare împotriva tăierilor ilegale de păduri, realizată exclusiv în HTML și CSS, fără JavaScript. Layout responsive cu Grid și Flexbox, meniu de navigare pentru telefon, validarea formularului și animații interactive, toate implementate în CSS.
+
+<sub>HTML · CSS · Grid · Flexbox · animații CSS · responsive</sub>
+</td>
+<td width="50%" valign="top">
 
 ### [Price Tracker](https://github.com/Miruna-Sommer/price-tracker)
 **Python · web scraping · baze de date**
@@ -67,6 +79,7 @@ Aplicație în linie de comandă care urmărește prețurile unor produse din ma
 | | |
 |---|---|
 | **Programare** | C, C++, Python, MATLAB |
+| **Web** | HTML, CSS (Grid, Flexbox, animații, design responsive) |
 | **Hardware** | Arduino, senzori (ultrasonic, lumină), servomotoare, motoare DC (L298N), matrice LED (MAX7219) |
 | **Unelte** | Git, GitHub, Linux, Visual Studio Code, Arduino IDE, LaTeX |
 | **Limbi** | română (nativ), engleză (C1, Cambridge English B2), franceză (B2, DELF B2) |
