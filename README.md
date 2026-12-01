@@ -1,15 +1,22 @@
 # Miruna Maria Sommer
 
-Studentă în anul 2 la Ingineria Sistemelor, Facultatea de Automatică și Calculatoare, Politehnica București.<br>
-Sisteme embedded cu Arduino · C / C++ · Python · HTML și CSS · [LinkedIn](https://www.linkedin.com/in/miruna-sommer-007601444/)
+**Studentă în anul 2 · Ingineria Sistemelor · Automatică și Calculatoare, Politehnica București**
+
+Construiesc proiecte în care software-ul controlează hardware: senzori, motoare și afișaje comandate de Arduino. Lucrez în principal în C și C++, folosesc Python pentru automatizare și date și realizez interfețe web în HTML și CSS.
+
+[LinkedIn](https://www.linkedin.com/in/miruna-sommer-007601444/)
 
 ---
 
-Mă interesează proiectele în care software-ul controlează hardware: senzori, motoare, afișaje. Lucrez mai ales cu Arduino și C++, iar pentru prelucrarea datelor folosesc Python.
+## Realizări
 
-- **Locul 6 din 20 de echipe** la Perpetuum 2026, competiția de inginerie de la Politehnica București
-- **Atestat profesional de informatică**, cu un afișaj LED portabil și un raport tehnic de 32 de pagini
-- **Logistics Specialist la LSAC**, coordonarea unei echipe de 20 de voluntari la un eveniment al facultății
+| | |
+|---|---|
+| **Locul 6 din 20 de echipe** | Perpetuum 2026, competiția de inginerie de la Politehnica București: mașinărie Rube Goldberg cu Arduino, proiectată, construită și programată în 8 ore |
+| **Atestat profesional de informatică** | afișaj LED portabil cu 7 aplicații în C++ și un raport tehnic de 32 de pagini |
+| **Coordonarea a 20 de voluntari** | Logistics Specialist la LSAC, liga studenților din Facultatea de Automatică și Calculatoare |
+
+---
 
 ## Proiecte
 
@@ -17,13 +24,13 @@ Mă interesează proiectele în care software-ul controlează hardware: senzori,
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Miruna-Sommer/perpetuum-chain-reaction">
-<img src="https://raw.githubusercontent.com/Miruna-Sommer/perpetuum-chain-reaction/main/media/photos/machine.jpg" alt="Mașinăria cu reacție în lanț" width="100%">
+<img src="https://raw.githubusercontent.com/Miruna-Sommer/perpetuum-chain-reaction/main/media/photos/machine-cover.jpg" alt="Mașinăria cu reacție în lanț" width="100%">
 </a>
 
 ### [Mașinărie cu reacție în lanț](https://github.com/Miruna-Sommer/perpetuum-chain-reaction)
 **Perpetuum 2026 · locul 6 din 20 de echipe**
 
-Mașinărie Rube Goldberg controlată de Arduino, construită în 8 ore într-o echipă de 3. Combină etape mecanice cu etape electronice: senzor ultrasonic pentru pornire, servomotor pentru barieră, fotorezistor cu calibrare automată și filtrare a declanșărilor false, motor DC comandat prin driverul L298N și o secvență finală de lumină și sunet.
+Mașinărie Rube Goldberg controlată de Arduino, construită în 8 ore într-o echipă de 3. Etape mecanice și electronice care se declanșează în lanț: senzor ultrasonic pentru pornire, servomotor pentru barieră, fotorezistor cu calibrare automată și filtrare a declanșărilor false, motor DC comandat prin L298N și o secvență finală de lumină și sunet.
 
 <sub>C++ · Arduino · HC-SR04 · servomotor · fotorezistor · L298N</sub>
 </td>
@@ -35,7 +42,7 @@ Mașinărie Rube Goldberg controlată de Arduino, construită în 8 ore într-o 
 ### [Afișaj LED tip metrou](https://github.com/Miruna-Sommer/matrice-led-arduino)
 **Proiect de atestat · 2024–2025**
 
-Afișaj portabil de 32×8 LED-uri, alimentat de la baterie, controlat de un Arduino Uno prin SPI. Rulează anunțuri ca în metroul din București și încă 6 aplicații pe același hardware: tramvai, ceas, cronometru, farmacie, parcare și semnal rutier. Documentat într-un raport tehnic de 32 de pagini.
+Afișaj portabil de 32×8 LED-uri, alimentat de la baterie și controlat de un Arduino Uno prin SPI. Rulează anunțuri ca în metroul din București și încă 6 aplicații pe același hardware: tramvai, ceas, cronometru, farmacie, parcare și semnal rutier. Documentat într-un raport tehnic de 32 de pagini.
 
 <sub>C++ · Arduino · MAX7219 · SPI · MD_Parola</sub>
 </td>
@@ -65,20 +72,30 @@ Aplicație în linie de comandă care urmărește prețurile unor produse din ma
 </tr>
 </table>
 
+---
+
 ## Competențe
 
 | | |
 |---|---|
-| **Programare** | C, C++, Python, MATLAB |
+| **Limbaje de programare** | C, C++, Python, MATLAB |
+| **Embedded și hardware** | Arduino, senzori (ultrasonic, lumină), servomotoare, motoare DC (L298N), matrice LED (MAX7219), SPI |
 | **Web** | HTML, CSS (Grid, Flexbox, animații, design responsive) |
-| **Hardware** | Arduino, senzori (ultrasonic, lumină), servomotoare, motoare DC (L298N), matrice LED (MAX7219) |
+| **Date** | SQLite, web scraping (requests, BeautifulSoup), grafice (matplotlib) |
 | **Unelte** | Git, GitHub, Linux, Visual Studio Code, Arduino IDE, LaTeX |
-| **Limbi** | română (nativ), engleză (C1, Cambridge English B2), franceză (B2, DELF B2) |
+
+---
 
 ## Educație
 
 **Universitatea Națională de Știință și Tehnologie POLITEHNICA București** · 2025 – prezent<br>
-Facultatea de Automatică și Calculatoare, Ingineria Sistemelor
+Facultatea de Automatică și Calculatoare, Ingineria Sistemelor<br>
+Cursuri relevante: Programarea Algoritmilor, Informatică Aplicată
 
 **Colegiul Național „Gheorghe Lazăr”, București** · 2021 – 2025<br>
-Matematică-Informatică, atestat profesional de informatică
+Matematică-Informatică · atestat profesional de informatică
+
+## Limbi străine
+
+**Engleză:** C1 scris și citit, B2 vorbit (Cambridge English B2)<br>
+**Franceză:** B2 (DELF B2)
