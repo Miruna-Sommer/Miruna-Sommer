@@ -17,7 +17,7 @@ Sunt în anul 1 la Automatică și Calculatoare (Ingineria Sistemelor), la Polit
 </a>
 
 **[Mașinărie cu reacție în lanț](https://github.com/Miruna-Sommer/perpetuum-chain-reaction)**<br>
-Făcută în 8 ore la Perpetuum Hackathon. Apropii mâna de senzor, se ridică o barieră, bila dărâmă dominourile peste un fotorezistor, iar o mașinuță dărâmă un zid. Are și clipuri.<br>
+Făcută în 8 ore la Perpetuum Hackathon. Apropii mâna de senzor, se ridică o barieră, o bilă mare pornește în cutie o bilă mică, care dărâmă dominourile peste un fotorezistor, iar o mașinuță dărâmă un zid. Are și clipuri.<br>
 <sub>C++ · Arduino · senzor ultrasonic · servomotor · L298N</sub>
 </td>
 <td width="50%" valign="top">
