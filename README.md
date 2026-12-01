@@ -1,24 +1,24 @@
-<h2 align="center">Salut, sunt Miruna Sommer</h2>
+<h1 align="center">Miruna Maria Sommer</h1>
 
 <p align="center">
-  Studentă în anul 1 la Automatică și Calculatoare, Ingineria Sistemelor · Politehnica București<br>
-  Arduino · C / C++ · Python · HTML și CSS
+  Studentă în anul 2 · Ingineria Sistemelor · Facultatea de Automatică și Calculatoare, Politehnica București
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/miruna-sommer-007601444/">LinkedIn</a> ·
-  <a href="https://miruna-sommer.github.io/stop-defrisarii/">Stop defrișării (site live)</a>
+  Sisteme embedded cu Arduino · C / C++ · Python
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/miruna-sommer-007601444/">LinkedIn</a>
 </p>
 
 ---
 
-Îmi place cel mai mult când codul face ceva în lumea reală: un motor care pornește, un senzor care reacționează, un afișaj care se aprinde. Lucrez mai ales cu Arduino și C++, dar scriu și în C, Python și fac site-uri în HTML și CSS.
+Mă interesează proiectele în care software-ul controlează hardware: senzori, motoare, afișaje. Lucrez mai ales cu Arduino și C++, iar pentru prelucrarea datelor folosesc Python.
 
-**Pe scurt**
-
-- **Locul 6 din 20 de echipe** la Perpetuum 2026, competiția de inginerie de la Politehnica București, cu o mașinărie Rube Goldberg construită în 8 ore
+- **Locul 6 din 20 de echipe** la Perpetuum 2026, competiția de inginerie de la Politehnica București
 - **Atestat profesional de informatică**, cu un afișaj LED portabil și un raport tehnic de 32 de pagini
-- **Logistics Specialist la LSAC**, liga studenților din facultate: am coordonat o echipă de 20 de voluntari la un eveniment al facultății
+- **Logistics Specialist la LSAC**, coordonarea unei echipe de 20 de voluntari la un eveniment al facultății
 
 ## Proiecte
 
@@ -30,9 +30,9 @@
 </a>
 
 ### [Mașinărie cu reacție în lanț](https://github.com/Miruna-Sommer/perpetuum-chain-reaction)
-**Perpetuum 2026 · locul 6 din 20**
+**Perpetuum 2026 · locul 6 din 20 de echipe**
 
-Mașinărie Rube Goldberg controlată de Arduino, construită în 8 ore cu echipa M&Ms. O mână apropiată de senzor ridică o barieră, o bilă mare eliberează în cutie o bilă mică, dominourile cad peste un fotorezistor, o mașinuță dărâmă un zid, iar totul se termină cu o explozie de lumină și sunet. README-ul are clipuri, schema etapelor și explicarea codului.
+Mașinărie Rube Goldberg controlată de Arduino, construită în 8 ore într-o echipă de 3. Combină etape mecanice cu etape electronice: senzor ultrasonic pentru pornire, servomotor pentru barieră, fotorezistor cu calibrare automată și filtrare a declanșărilor false, motor DC comandat prin driverul L298N și o secvență finală de lumină și sunet.
 
 <sub>C++ · Arduino · HC-SR04 · servomotor · fotorezistor · L298N</sub>
 </td>
@@ -44,30 +44,18 @@ Mașinărie Rube Goldberg controlată de Arduino, construită în 8 ore cu echip
 ### [Afișaj LED tip metrou](https://github.com/Miruna-Sommer/matrice-led-arduino)
 **Proiect de atestat · 2024–2025**
 
-Afișaj portabil de 32×8 LED-uri, alimentat de la baterie, care rulează anunțuri ca în metroul din București. Pe același hardware am făcut încă 6 aplicații: tramvai, ceas, cronometru, farmacie, parcare și semnal rutier. Proiectul are și un raport tehnic de 32 de pagini.
+Afișaj portabil de 32×8 LED-uri, alimentat de la baterie, controlat de un Arduino Uno prin SPI. Rulează anunțuri ca în metroul din București și încă 6 aplicații pe același hardware: tramvai, ceas, cronometru, farmacie, parcare și semnal rutier. Documentat într-un raport tehnic de 32 de pagini.
 
 <sub>C++ · Arduino · MAX7219 · SPI · MD_Parola</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://miruna-sommer.github.io/stop-defrisarii/">
-<img src="https://raw.githubusercontent.com/Miruna-Sommer/stop-defrisarii/main/docs/pledge-animation.gif" alt="Brazii cresc când bifezi promisiunile" width="100%">
-</a>
-
-### [Stop defrișării](https://github.com/Miruna-Sommer/stop-defrisarii)
-**Landing page · [site live](https://miruna-sommer.github.io/stop-defrisarii/)**
-
-Pagină împotriva tăierilor ilegale de păduri, făcută doar cu HTML și CSS, fără JavaScript. Când bifezi o promisiune, crește un brad în locul unui ciot. Meniul de pe telefon, validarea formularului și toate animațiile sunt făcute în CSS.
-
-<sub>HTML · CSS · Grid · Flexbox · animații CSS · responsive</sub>
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### [Price Tracker](https://github.com/Miruna-Sommer/price-tracker)
-**Python · web scraping**
+**Python · web scraping · baze de date**
 
-Program care urmărește prețurile unor produse din magazine online. Extrage prețul din pagină, păstrează istoricul într-o bază de date SQLite, anunță scăderile de preț și desenează graficul evoluției. Respectă `robots.txt`, face pauze între cereri și are teste unitare.
+Aplicație în linie de comandă care urmărește prețurile unor produse din magazine online. Extrage prețul din pagină prin trei metode (JSON-LD, meta tag-uri, selectori CSS), păstrează istoricul într-o bază de date SQLite, semnalează scăderile de preț și generează graficul evoluției. Respectă `robots.txt`, limitează frecvența cererilor și are teste unitare.
 
 <sub>Python · requests · BeautifulSoup · SQLite · matplotlib</sub>
 </td>
@@ -79,9 +67,8 @@ Program care urmărește prețurile unor produse din magazine online. Extrage pr
 | | |
 |---|---|
 | **Programare** | C, C++, Python, MATLAB |
-| **Web** | HTML, CSS, LaTeX |
-| **Hardware** | Arduino, senzori (ultrasonic, lumină), servomotoare și motoare DC (L298N), matrice LED |
-| **Unelte** | Git, GitHub, Linux, Visual Studio Code, Arduino IDE |
+| **Hardware** | Arduino, senzori (ultrasonic, lumină), servomotoare, motoare DC (L298N), matrice LED (MAX7219) |
+| **Unelte** | Git, GitHub, Linux, Visual Studio Code, Arduino IDE, LaTeX |
 | **Limbi** | română (nativ), engleză (C1, Cambridge English B2), franceză (B2, DELF B2) |
 
 ## Educație
@@ -91,9 +78,3 @@ Facultatea de Automatică și Calculatoare, Ingineria Sistemelor
 
 **Colegiul Național „Gheorghe Lazăr”, București** · 2021 – 2025<br>
 Matematică-Informatică, atestat profesional de informatică
-
----
-
-<p align="center">
-  În afara programării: pian, tobe, ukulele, fotografie, citit și călătorii.
-</p>
